@@ -103,6 +103,12 @@ footer{padding:26px;text-align:center;font-size:12px;color:var(--mute);border-to
  details p{padding-left:0}
 }
 @media(prefers-reduced-motion:reduce){.float,.band div{animation:none}.rise{opacity:1;translate:none;transition:none}.lead i{opacity:1}}
+/* Anh bảo 30/12: chỉ hiện phần đầu, ẩn phần còn lại; chữ không dính lên đầu. Muốn hiện lại: xoá khối này. */
+nav,.band,section,footer{display:none}
+.hero{--f:min(7vw,9svh);display:flex;flex-direction:column;align-items:center;min-height:520px;padding-top:4svh}
+h1{position:static;font-size:var(--f);line-height:1.3;margin-bottom:24px}
+.head{position:relative;left:auto;top:auto;translate:none;flex:none;margin:auto 0;height:min(calc(96svh - 2.6 * var(--f) - 44px),100vw)}
+@media(max-width:760px){.hero{--f:9vw;min-height:520px;padding-top:9svh} h1{font-size:var(--f)} .head{top:auto;height:min(108vw,calc(91svh - 2.6 * var(--f) - 44px))}}
 </style>
 <noscript><style>.rise{opacity:1;translate:none}</style></noscript>
 <!-- Google Tag Manager -->
@@ -140,11 +146,8 @@ footer{padding:26px;text-align:center;font-size:12px;color:var(--mute);border-to
     <!-- End Google Tag Manager (noscript) -->
 <nav><a href="#ve-toi">Về tôi</a><a href="#gia-tri">Giá trị</a><a href="#bai-viet">Bài viết</a><a href="#lien-he">Liên hệ</a></nav>
 <header class="hero">
- <h1>Chào, tôi là <br class="m">Thanh Vũ</h1>
+ <h1>Xin chào, tôi là<br>Nguyễn Thanh Vũ</h1>
  <div class="head" id="head"><img src="assets/3d/c.webp" alt="Đầu 3D Nguyễn Thanh Vũ" data-k="c" class=on><img src="assets/3d/l.webp" alt="" data-k="l"><img src="assets/3d/r.webp" alt="" data-k="r"><img src="assets/3d/u.webp" alt="" data-k="u"><img src="assets/3d/d.webp" alt="" data-k="d"><img src="assets/3d/ul.webp" alt="" data-k="ul"><img src="assets/3d/ur.webp" alt="" data-k="ur"><img src="assets/3d/dl.webp" alt="" data-k="dl"><img src="assets/3d/dr.webp" alt="" data-k="dr"><img src="assets/3d/nhay.webp" alt="" data-k="nhay"><img src="assets/3d/cuoi.webp" alt="" data-k="cuoi"><img src="assets/3d/nhan.webp" alt="" data-k="nhan"><img src="assets/3d/nghi.webp" alt="" data-k="nghi"></div>
- <p class="intro">Giúp bác sĩ, dược sĩ, chuyên gia y tế xây kênh online sạch và bền</p>
- <div class="who"><em>XÂY KÊNH ONLINE</em><div class="role">Coach<br>chuyên gia</div>
-  <div class="stats"><div><b>7</b><span>bài viết</span></div><div><b>2027</b><span>mục tiêu Ironman</span></div></div></div>
 </header>
 
 <div class="band" aria-hidden="true"><div><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i></div><div><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i></div></div>
