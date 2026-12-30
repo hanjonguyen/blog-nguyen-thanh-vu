@@ -1,179 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nguyễn Thanh Vũ — Coach xây kênh online cho chuyên gia y tế</title>
 <meta name="description" content="Nguyễn Thanh Vũ — coach xây kênh online cho bác sĩ, dược sĩ, chuyên gia y tế. Làm sạch, làm bền, đúng tiêu chuẩn cộng đồng. Thế giới bên trong, giá trị cốt lõi và các bài viết về xây kênh." />
-<meta name="theme-color" content="#7b1e2b" />
 <meta property="og:title" content="Nguyễn Thanh Vũ — Coach xây kênh online cho chuyên gia y tế" />
 <meta property="og:description" content="Giúp người giỏi nghề được nhiều người biết đến — bằng cách sạch và bền." />
 <meta property="og:type" content="website" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<meta name="theme-color" content="#121016">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;800;900&family=Be+Vietnam+Pro:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --wine:#7b1e2b; --wine-deep:#561019; --wine-bright:#a02234; --wine-soft:#c97b85;
-    --cream:#f7f4ef; --cream-pure:#ffffff;
-    --ink:#1a1416; --ink-dim:#5c5256; --ink-faint:#7a7176;
-    --black:#0d0b0c;
-    --light:#f2ede6; --light-dim:rgba(242,237,230,0.72); --light-faint:rgba(242,237,230,0.45);
-    --rule:rgba(123,30,43,0.22); --rule-soft:rgba(26,20,22,0.12);
-    --maxw:1120px;
-    --serif:'Playfair Display', Georgia, 'Times New Roman', serif;
-    --sans:'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
-  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;}
-  img{max-width:100%;display:block;}
-  a{color:var(--wine);text-decoration:none;transition:color .2s ease;}
-  a:hover{color:var(--wine-bright);}
-  h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;color:var(--ink);margin:0;}
-  ::selection{background:var(--wine);color:var(--light);}
-  .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:28px;}
-  .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--wine);font-weight:600;margin:0 0 18px;}
-
-  /* nav */
-  .nav{position:sticky;top:0;z-index:50;background:rgba(247,244,239,0.88);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--rule-soft);}
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:74px;}
-  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:700;font-size:20px;color:var(--ink);letter-spacing:.01em;}
-  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--wine);box-shadow:0 0 0 4px rgba(123,30,43,.12);flex:none;}
-  .nav-links{display:flex;gap:30px;}
-  .nav-links a{color:var(--ink-dim);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;}
-  .nav-links a:hover{color:var(--wine);}
-  .nav-toggle{display:none;background:none;border:0;font-size:26px;line-height:1;color:var(--wine);cursor:pointer;padding:6px;}
-
-  /* hero */
-  .hero{position:relative;overflow:hidden;padding:104px 0 92px;border-bottom:1px solid var(--rule);}
-  .hero-inner{position:relative;display:grid;grid-template-columns:1.3fr .82fr;gap:60px;align-items:center;}
-  .hero h1{font-size:clamp(40px,6vw,84px);margin:6px 0 24px;letter-spacing:-.5px;}
-  .hero h1 span{color:var(--wine);font-style:italic;}
-  .hero .lead{font-family:var(--serif);font-size:clamp(18px,2.1vw,23px);font-weight:400;font-style:italic;color:var(--ink-dim);margin:0 0 36px;max-width:46ch;line-height:1.6;}
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:15px 28px;border-radius:0;font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-family:var(--sans);border:1px solid transparent;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease;}
-  .btn-primary{background:var(--wine);color:var(--light);}
-  .btn-primary:hover{background:var(--wine-bright);color:var(--light);}
-  .btn-ghost{background:transparent;color:var(--wine);border-color:var(--rule);}
-  .btn-ghost:hover{border-color:var(--wine);color:var(--wine-bright);}
-
-  .hero-card{background:var(--wine-deep);border:1px solid rgba(201,123,133,.30);padding:26px;color:var(--light);position:relative;overflow:hidden;}
-  .hero-card::before{content:"";position:absolute;inset:9px;border:1px solid rgba(201,123,133,.16);pointer-events:none;}
-  .hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 16%;border:1px solid rgba(201,123,133,.40);margin-bottom:20px;}
-  .hero-card h3{color:var(--light);font-size:22px;margin:0 0 4px;}
-  .hero-card .role{color:var(--light-dim);font-size:13.5px;margin:0 0 18px;}
-  .pill{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border:1px solid rgba(201,123,133,.34);color:var(--wine-soft);margin:0 7px 7px 0;}
-
-  /* sections */
-  section{padding:96px 0;}
-  .alt{background:var(--cream-pure);}
-  .section-head{max-width:64ch;margin-bottom:54px;}
-  .section-head h2{font-size:clamp(30px,4.2vw,48px);margin:0 0 16px;}
-  .section-head p{color:var(--ink-dim);font-family:var(--serif);font-style:italic;font-size:20px;margin:0;}
-
-  /* story (thế giới bên trong) */
-  .story{border-top:1px solid var(--rule);}
-  .story-item{padding:44px 4px;border-bottom:1px solid var(--rule);transition:background .2s ease;}
-  .story-item:hover{background:rgba(123,30,43,.035);}
-  .story-item .q{display:flex;align-items:baseline;gap:22px;margin:0 0 16px;}
-  .story-item .num{font-family:var(--serif);font-size:50px;color:var(--wine-soft);font-weight:700;line-height:1;flex:none;}
-  .story-item h3{font-size:25px;}
-  .story-item p{margin:0 0 12px;color:var(--ink-dim);max-width:82ch;}
-  .story-item p:last-child{margin-bottom:0;}
-  .story-item .takeaway{margin-top:18px;padding-left:20px;border-left:2px solid var(--wine);font-family:var(--serif);font-style:italic;color:var(--wine-deep);font-size:19px;line-height:1.5;max-width:74ch;}
-
-  /* pull quote block (Câu chuyện) - dark */
-  .feature-dark{background:var(--black);color:var(--light);position:relative;overflow:hidden;}
-  .feature-dark::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 20% 0%,rgba(160,34,52,.34),transparent 56%),radial-gradient(100% 100% at 100% 100%,rgba(123,30,43,.30),transparent 60%);pointer-events:none;}
-  .feature-dark .wrap{position:relative;}
-  .feature-dark .eyebrow{color:var(--wine-soft);}
-  .feature-dark h2{color:var(--light);font-size:clamp(28px,3.8vw,44px);margin:0 0 22px;}
-  .feature-dark p{color:var(--light-dim);max-width:62ch;margin:0 0 18px;}
-  .feature-dark .pull{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,3.2vw,34px);line-height:1.4;color:var(--wine-soft);border-left:2px solid rgba(201,123,133,.5);padding-left:26px;margin:30px 0;max-width:30ch;}
-
-  /* values */
-  .values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--rule);background:var(--cream-pure);}
-  .value{padding:38px 30px;border-right:1px solid var(--rule-soft);}
-  .value:last-child{border-right:0;}
-  .value .ic{width:50px;height:50px;display:grid;place-items:center;border:1px solid var(--rule);margin-bottom:22px;}
-  .value .ic svg{width:24px;height:24px;stroke:var(--wine);fill:none;stroke-width:1.6;}
-  .value h3{font-size:22px;margin:0 0 9px;color:var(--wine);}
-  .value p{margin:0;color:var(--ink-dim);font-size:14.5px;}
-
-  /* gallery */
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-  .gallery figure{margin:0;border:1px solid var(--rule);overflow:hidden;background:var(--cream-pure);}
-  .gallery figure img{width:100%;height:480px;object-fit:cover;object-position:center 30%;transition:transform .4s ease;}
-  .gallery figure:hover img{transform:scale(1.03);}
-  .gallery .g-wide{grid-column:1 / -1;}
-  .gallery .g-wide img{height:420px;object-position:center 28%;}
-  .gallery figcaption{padding:14px 18px;font-size:13.5px;color:var(--ink-dim);border-top:1px solid var(--rule-soft);}
-
-  /* posts grid */
-  .posts-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-  .post-card{background:var(--cream-pure);border:1px solid var(--rule);padding:32px 34px;display:flex;flex-direction:column;transition:border-color .2s ease,transform .2s ease;}
-  .post-card:hover{border-color:var(--wine);transform:translateY(-3px);}
-  .post-card.feat{grid-column:1 / -1;padding:42px 42px;}
-  .post-tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-bottom:14px;}
-  .post-card h3{font-size:23px;margin:0 0 12px;line-height:1.26;transition:color .2s ease;}
-  .post-card.feat h3{font-size:32px;}
-  .post-card:hover h3{color:var(--wine);}
-  .post-card p{color:var(--ink-dim);margin:0 0 20px;flex:1 1 auto;}
-  .post-card.feat p{font-family:var(--serif);font-size:18px;max-width:62ch;}
-  .read-more{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--wine);display:inline-flex;align-items:center;gap:8px;transition:gap .2s ease;}
-  .post-card:hover .read-more{gap:12px;}
-
-  /* contact */
-  .contact-card{background:var(--black);color:var(--light);border:1px solid rgba(201,123,133,.4);padding:64px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;position:relative;overflow:hidden;}
-  .contact-card::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 16% 0%,rgba(160,34,52,.4),transparent 58%);pointer-events:none;}
-  .contact-card .c-copy{position:relative;}
-  .contact-card .eyebrow{color:var(--wine-soft);}
-  .contact-card h2{color:var(--light);font-size:clamp(26px,3.6vw,40px);margin:0 0 14px;}
-  .contact-card p{color:var(--light-dim);margin:0;font-family:var(--serif);font-style:italic;font-size:18px;}
-  .contact-actions{display:flex;flex-direction:column;gap:11px;position:relative;}
-  .contact-actions a{display:flex;align-items:center;gap:14px;background:transparent;border:1px solid rgba(201,123,133,.34);color:var(--light);padding:15px 20px;font-weight:500;font-size:15px;transition:border-color .2s ease,color .2s ease;}
-  .contact-actions a:hover{border-color:var(--wine-soft);color:var(--wine-soft);}
-  .contact-actions svg{width:18px;height:18px;stroke:var(--wine-soft);fill:none;stroke-width:1.6;flex:none;}
-
-  /* footer */
-  .footer{border-top:1px solid var(--rule-soft);padding:44px 0;color:var(--ink-faint);font-size:12.5px;letter-spacing:.06em;}
-  .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
-  .footer .fb{font-family:var(--serif);font-size:18px;color:var(--ink);}
-
-  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease;}
-  .reveal.in{opacity:1;transform:none;}
-  .no-js .reveal{opacity:1;transform:none;}
-
-  @media (max-width:900px){
-    .hero-inner{grid-template-columns:1fr;gap:40px;}
-    .hero-card{max-width:380px;}
-    .hero{padding:64px 0 56px;}
-    .values{grid-template-columns:repeat(2,1fr);}
-    .value:nth-child(2){border-right:0;}
-    .value{border-bottom:1px solid var(--rule-soft);}
-    .contact-card{grid-template-columns:1fr;padding:44px 30px;}
-    .nav-links{display:none;}
-    .nav-toggle{display:block;}
-    .nav-links.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--cream-pure);border-bottom:1px solid var(--rule);padding:6px 28px 16px;}
-    .nav-links.open a{padding:14px 0;border-bottom:1px solid var(--rule-soft);}
-  }
-  @media (max-width:560px){
-    section{padding:64px 0;}
-    .values{grid-template-columns:1fr;}
-    .value{border-right:0;}
-    .story-item{padding:34px 0;}
-    .story-item .q{gap:14px;}
-    .story-item .num{font-size:38px;}
-    .posts-grid{grid-template-columns:1fr;}
-    .post-card.feat h3{font-size:26px;}
-    .gallery{grid-template-columns:1fr;}
-    .gallery figure img,.gallery .g-wide img{height:340px;}
-  }
-  @media (prefers-reduced-motion: reduce){.reveal{opacity:1!important;transform:none!important;}html{scroll-behavior:auto;}}
+:root{--bg:#121016;--wine:#6d28d9;--ink:#ebe9f0;--mute:#a9a4b8;--gold:#ffa62b;--line:#ffffff1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 "Be Vietnam Pro",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,.role,.no,.type b{font-family:Kanit,"Be Vietnam Pro",sans-serif;font-weight:900;text-transform:uppercase}
+nav{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:22px 4vw}
+nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.06em;font:600 15px Kanit,sans-serif}
+nav a:hover{color:var(--gold)}
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;background:radial-gradient(34% 52% at 36% 58%,#5b1e9e55,transparent 70%),radial-gradient(24% 36% at 66% 52%,#7c3aed2e,transparent 70%)}
+h1,h2{background:linear-gradient(#f4f3f7 20%,#b9b7c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{position:absolute;top:66px;left:0;right:0;text-align:center;font-size:7.6vw;line-height:1.35;white-space:nowrap}
+.head{position:absolute;z-index:2;left:50%;top:calc(66px + 5.4vw);height:min(70svh,46vw);aspect-ratio:880/980;translate:-50% 0;will-change:transform;cursor:pointer;transition:transform .25s ease-out}
+.head img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.head img.on{opacity:1}
+.m{display:none}
+.band{position:relative;z-index:4;overflow:hidden;padding:30px 0}
+.band div{display:flex;width:max-content;animation:run 30s linear infinite;background:linear-gradient(90deg,#4c1d95,#7c3aed,#4c1d95);padding:12px 0;font:800 clamp(20px,2.6vw,36px) Kanit,sans-serif;text-transform:uppercase;white-space:nowrap}
+.band div+div{background:#1d1a24;border-block:1px solid var(--line);animation-direction:reverse;margin-top:8px;color:var(--mute)}
+.band span,.band i{font-style:normal;padding:0 18px}
+@keyframes run{to{translate:-50% 0}}
+.intro{position:absolute;z-index:3;left:4vw;bottom:6svh;max-width:250px;text-transform:uppercase;font-size:13px;font-weight:700;letter-spacing:.04em}
+.who{position:absolute;z-index:3;right:4vw;bottom:5svh;text-align:right}
+.who em{font-family:Kanit;font-style:normal;color:var(--gold);font-size:clamp(18px,1.8vw,28px)}
+.role{font-size:clamp(34px,4.6vw,72px);line-height:1.12}
+.stats{display:flex;gap:28px;justify-content:flex-end;margin-top:14px}
+.stats b{display:block;font:900 clamp(28px,2.6vw,42px)/1.2 Kanit}
+.stats span{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+section{padding:110px 6vw;position:relative}
+h2{font-size:clamp(56px,11vw,170px);line-height:1.2;text-align:center;margin-bottom:40px}
+.about{text-align:center;min-height:100svh}
+.lead{max-width:760px;margin:0 auto 36px;font-size:clamp(19px,2.1vw,28px);font-weight:500;line-height:1.6}
+.lead i{font-style:normal;opacity:.16;transition:opacity .25s}
+.lead i.lit{opacity:1}
+.btn{display:inline-block;padding:15px 34px;border-radius:99px;border:2px solid var(--ink);text-decoration:none;text-transform:uppercase;font-weight:700;font-size:13px;letter-spacing:.1em}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.float{position:absolute;width:clamp(90px,12vw,190px);filter:drop-shadow(0 20px 30px #000c);animation:bob 6s ease-in-out infinite}
+.f1{left:5%;top:60px} .f2{right:6%;top:90px;animation-delay:-2s} .f3{left:9%;top:470px;animation-delay:-4s} .f4{right:9%;top:460px;animation-delay:-1s}
+.about .btn{border:0;background:linear-gradient(90deg,#4c1d95,#a855f7);color:#fff}
+@keyframes bob{50%{transform:translateY(-22px) rotate(8deg)}}
+.qa{max-width:900px;margin:90px auto 0;text-align:left}
+.qa>h4{text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--gold);margin-bottom:12px}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 0;font-size:clamp(17px,2vw,24px);font-weight:700;display:flex;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary span{font-family:Kanit;font-weight:400;color:var(--wine);filter:brightness(2)}
+details p{padding:0 0 24px 46px;color:var(--mute)}
+.values ul{list-style:none;max-width:1000px;margin:0 auto}
+.values li{display:grid;grid-template-columns:130px 1fr;gap:0 24px;padding:30px;margin-bottom:16px;border:1.5px solid #ebe9f055;border-radius:30px;background:radial-gradient(60% 100% at 100% 100%,#6d28d944,transparent)}
+.values li span{grid-row:span 2;font:900 clamp(48px,6vw,84px)/1 Kanit;color:var(--ink)}
+.values h3{text-transform:uppercase;font:800 clamp(20px,2.4vw,30px) Kanit,sans-serif}
+.values p{color:var(--mute)}
+.stack{max-width:1100px;margin:0 auto}
+.card{position:sticky;top:calc(36px + var(--i)*16px);background:#141119;border:2px solid #ebe9f0aa;border-radius:40px;padding:30px;margin-bottom:12vh;transform-origin:top center;box-shadow:0 -18px 50px #0008}
+.card header{display:flex;align-items:center;gap:26px;margin-bottom:22px}
+.no{font-size:clamp(48px,7vw,104px);line-height:1}
+.card small{text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-size:11px;font-weight:700}
+.card h3{font-size:clamp(17px,2.1vw,28px);line-height:1.35;text-transform:uppercase}
+.go{margin-left:auto;flex:none;width:46px;height:46px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px}
+.cbody{display:grid;grid-template-columns:1fr 1.25fr;gap:22px}
+.desc{border:1px solid var(--line);border-radius:24px;padding:26px;background:radial-gradient(90% 80% at 90% 100%,#6d28d966,transparent);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.desc a{font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.12em}
+.art{height:320px;border-radius:24px;overflow:hidden;background:#000}
+.art img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+.type{display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#6d28d9,#1c0f36)}
+.type b{font-size:clamp(40px,6vw,86px);line-height:1.2}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1100px;margin:0 auto}
+.shots img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block}
+figcaption{padding:14px 4px;color:var(--mute);font-size:14px}
+.contact{text-align:center;background:radial-gradient(70% 80% at 50% 100%,#4c1d95aa,transparent)}
+.contact p{max-width:620px;margin:0 auto 30px;color:var(--mute)}
+footer{padding:26px;text-align:center;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+.rise{opacity:0;translate:0 40px;transition:.7s}
+.rise.in{opacity:1;translate:0 0}
+@media(max-width:760px){
+ nav{padding:16px 18px} nav a{font-size:11px;letter-spacing:.06em}
+ .hero{min-height:700px}
+ h1{top:56px;font-size:11.4vw;line-height:1.35} .m{display:inline}
+ .head{height:100vw;top:calc(56px + 31vw)}
+ .intro{left:18px;right:18px;bottom:18px;max-width:none;text-align:center;font-size:10px}
+ .who{right:18px;bottom:72px} .role{font-size:30px} .stats{gap:14px}
+ section{padding:80px 20px}
+ .float{width:62px;top:18px} .f1{left:14px} .f2{right:14px} .f3,.f4{display:none}
+ .values li{grid-template-columns:70px 1fr}
+ .card{position:relative;top:0;border-radius:28px;padding:18px;margin-bottom:22px}
+ .card header{gap:14px} .go{display:none}
+ .cbody{grid-template-columns:1fr} .art{height:220px;order:-1}
+ .shots{grid-template-columns:1fr}
+ details p{padding-left:0}
+}
+@media(prefers-reduced-motion:reduce){.float,.band div{animation:none}.rise{opacity:1;translate:none;transition:none}.lead i{opacity:1}}
 </style>
-
-    <!-- Google Tag Manager -->
+<noscript><style>.rise{opacity:1;translate:none}</style></noscript>
+<!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -200,247 +132,119 @@
         })(window, document, "clarity", "script", "xf52pujnzt");
     </script>
     <!-- End Microsoft Clarity -->
-  </head>
-<body class="no-js">
-    <!-- Google Tag Manager (noscript) -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TV837VZN"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
+<nav><a href="#ve-toi">Về tôi</a><a href="#gia-tri">Giá trị</a><a href="#bai-viet">Bài viết</a><a href="#lien-he">Liên hệ</a></nav>
+<header class="hero">
+ <h1>Chào, tôi là <br class="m">Thanh Vũ</h1>
+ <div class="head" id="head"><img src="assets/3d/c.webp" alt="Đầu 3D Nguyễn Thanh Vũ" data-k="c" class=on><img src="assets/3d/l.webp" alt="" data-k="l"><img src="assets/3d/r.webp" alt="" data-k="r"><img src="assets/3d/u.webp" alt="" data-k="u"><img src="assets/3d/d.webp" alt="" data-k="d"><img src="assets/3d/ul.webp" alt="" data-k="ul"><img src="assets/3d/ur.webp" alt="" data-k="ur"><img src="assets/3d/dl.webp" alt="" data-k="dl"><img src="assets/3d/dr.webp" alt="" data-k="dr"><img src="assets/3d/nhay.webp" alt="" data-k="nhay"><img src="assets/3d/cuoi.webp" alt="" data-k="cuoi"><img src="assets/3d/nhan.webp" alt="" data-k="nhan"><img src="assets/3d/nghi.webp" alt="" data-k="nghi"></div>
+ <p class="intro">Giúp bác sĩ, dược sĩ, chuyên gia y tế xây kênh online sạch và bền</p>
+ <div class="who"><em>XÂY KÊNH ONLINE</em><div class="role">Coach<br>chuyên gia</div>
+  <div class="stats"><div><b>7</b><span>bài viết</span></div><div><b>2027</b><span>mục tiêu Ironman</span></div></div></div>
+</header>
 
+<div class="band" aria-hidden="true"><div><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i></div><div><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i><span>Xây kênh online</span><i>✦</i><span>Bác sĩ</span><i>✦</i><span>Dược sĩ</span><i>✦</i><span>Chuyên gia y tế</span><i>✦</i><span>Làm sạch</span><i>✦</i><span>Làm bền</span><i>✦</i><span>Kênh nút bạc</span><i>✦</i><span>Ironman 2027</span><i>✦</i><span>Mê cá koi</span><i>✦</i><span>BNI · Eagle Camp</span><i>✦</i><span>Dân Sài Gòn</span><i>✦</i><span>Facebook</span><i>✦</i><span>Bộ não thứ hai</span><i>✦</i><span>AI</span><i>✦</i></div></div>
 
-  <nav class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="index.html"><span class="dot"></span>Nguyễn Thanh Vũ</a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#the-gioi">Thế giới bên trong</a>
-        <a href="#cau-chuyen">Câu chuyện</a>
-        <a href="#gia-tri">Giá trị</a>
-        <a href="#bai-viet">Bài viết</a>
-        <a href="#lien-he">Liên hệ</a>
-      </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
-    </div>
-  </nav>
+<section class="about" id="ve-toi">
+ <img class="float f1" src="assets/icon/1.webp" alt=""><img class="float f2" src="assets/icon/2.webp" alt=""><img class="float f3" src="assets/icon/3.webp" alt=""><img class="float f4" src="assets/icon/4.webp" alt="">
+ <h2>Về tôi</h2>
+ <span id="cau-chuyen"></span><p class="lead" id="lead">Tôi từng mất tất cả chỉ sau một đêm: kênh bị Facebook khóa, mấy năm gây dựng bay sạch. Tôi làm lại từ con số không, lần này làm sạch, làm bền. Cái kênh đó về sau lên tới nút bạc. Muốn đi xa trên internet, không thể đi bằng chiêu trò.</p>
+ <a class="btn" href="cau-chuyen.html">Đọc trọn câu chuyện</a>
+ <div class="qa" id="the-gioi"><h4>Thế giới bên trong tôi</h4><details><summary><span>01</span>Mọi người thường hỏi tôi điều gì?</summary><p>Tại sao phải làm online. Tại sao phải dùng AI. Tại sao phải có “bộ não thứ hai”. Tại sao phải chạy quảng cáo. Tại sao là Facebook chứ không phải TikTok, là Fanbox chứ không phải YouTube. Người ta hỏi tôi nhiều nhất là những câu “tại sao” — và tôi mê nhất là ngồi trả lời cho rõ ngọn ngành.</p></details><details><summary><span>02</span>Tôi thích nói về điều gì?</summary><p>Tôi thích nói về cách vận hành cả một hệ thống internet — cái tôi hay gọi là “internet power system”. Một cái kênh không sống nhờ may rủi, nó sống nhờ hệ thống đứng sau.</p></details><details><summary><span>03</span>Điều gì đến với tôi một cách dễ dàng?</summary><p>Mọi thao tác trên internet. Sở trường của tôi là đam mê internet tới mức cái gì người khác thấy rối, tôi thấy nhẹ tênh. Đặt tôi trước một cái kênh, tôi biết phải làm gì.</p></details><details><summary><span>04</span>Khi rảnh, tôi thường làm gì?</summary><p>Tôi research. Đọc sách về kinh doanh, về tư duy, về marketing. Với tôi nghỉ ngơi không phải là ngừng học, mà là đổi sang một thứ mình tò mò hơn.</p></details><details><summary><span>05</span>Nếu viết một cuốn sách, tôi viết về gì?</summary><p>Marketing online. Tôi mê những tiêu đề kiểu “Làm thế nào để...” — vì người đọc cần một con đường rõ ràng, chứ không cần thêm một bài lý thuyết nữa.</p></details><details><summary><span>06</span>Sau này về già, tôi muốn gì?</summary><p>Khi không còn phải làm vì tiền nữa, tôi muốn được sống tự do và đi du lịch. Những chuyến xuyên Việt cùng gia đình bây giờ là bản nháp cho cái đời sống đó. Tôi xây hệ thống không phải để bận rộn hơn, mà để một ngày được rảnh rang.</p></details><details><summary><span>07</span>Sứ mệnh công việc của tôi là gì?</summary><p>Giúp những chuyên gia y tế giỏi nghề được nhiều người biết đến và có học viên, bệnh nhân đều đặn — bằng một con đường sạch, đúng chuẩn, không thổi phồng. Tôi muốn là người đầu tiên thật sự có ích trên hành trình internet marketing của họ.</p></details></div>
+</section>
 
-  <!-- HERO -->
-  <header class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Coach xây kênh online · Chuyên gia y tế</p>
-        <h1>Xin chào, tôi là <span>Nguyễn Thanh Vũ</span></h1>
-        <p class="lead">Tôi giúp bác sĩ, dược sĩ, chuyên gia y tế xây kênh online sạch và bền — để người giỏi nghề được nhiều người biết đến mà không phải chạy theo chiêu trò.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#the-gioi">Thế giới bên trong tôi</a>
-          <a class="btn btn-ghost" href="#bai-viet">Xem bài viết</a>
-        </div>
-      </div>
-      <aside class="hero-card reveal">
-        <img class="hero-photo" src="assets/vu-portrait-suit.jpg" alt="Chân dung Nguyễn Thanh Vũ" />
-        <h3>Nguyễn Thanh Vũ</h3>
-        <p class="role">Mentor cầm tay chỉ việc · Dân Sài Gòn</p>
-        <div>
-          <span class="pill">Kênh nút bạc</span>
-          <span class="pill">Ironman 2027</span>
-          <span class="pill">Mê cá koi</span>
-          <span class="pill">BNI · Eagle Camp</span>
-        </div>
-      </aside>
-    </div>
-  </header>
-
-  <!-- THẾ GIỚI BÊN TRONG -->
-  <section id="the-gioi">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Thế giới bên trong</p>
-        <h2>Tôi là ai, ở phía sau công việc</h2>
-        <p>Bảy câu hỏi soi vào con người thật của tôi — vì sao những điều tôi làm lại có ý nghĩa với tôi.</p>
-      </div>
-      <div class="story">
-        <div class="story-item reveal">
-          <div class="q"><span class="num">01</span><h3>Mọi người thường hỏi tôi điều gì?</h3></div>
-          <p>Tại sao phải làm online. Tại sao phải dùng AI. Tại sao phải có "bộ não thứ hai". Tại sao phải chạy quảng cáo. Tại sao là Facebook chứ không phải TikTok, là Fanbox chứ không phải YouTube.</p>
-          <p class="takeaway">Người ta hỏi tôi nhiều nhất là những câu "tại sao" — và tôi mê nhất là ngồi trả lời cho rõ ngọn ngành.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">02</span><h3>Tôi thích nói về điều gì?</h3></div>
-          <p>Tôi thích nói về cách vận hành cả một hệ thống internet — cái tôi hay gọi là "internet power system". Một cái kênh không sống nhờ may rủi, nó sống nhờ hệ thống đứng sau.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">03</span><h3>Điều gì đến với tôi một cách dễ dàng?</h3></div>
-          <p>Mọi thao tác trên internet. Sở trường của tôi là đam mê internet tới mức cái gì người khác thấy rối, tôi thấy nhẹ tênh. Đặt tôi trước một cái kênh, tôi biết phải làm gì.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">04</span><h3>Khi rảnh, tôi thường làm gì?</h3></div>
-          <p>Tôi research. Đọc sách về kinh doanh, về tư duy, về marketing. Với tôi nghỉ ngơi không phải là ngừng học, mà là đổi sang một thứ mình tò mò hơn.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">05</span><h3>Nếu viết một cuốn sách, tôi viết về gì?</h3></div>
-          <p>Marketing online. Tôi mê những tiêu đề kiểu "Làm thế nào để..." — vì người đọc cần một con đường rõ ràng, chứ không cần thêm một bài lý thuyết nữa.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">06</span><h3>Sau này về già, tôi muốn gì?</h3></div>
-          <p>Khi không còn phải làm vì tiền nữa, tôi muốn được sống tự do và đi du lịch. Những chuyến xuyên Việt cùng gia đình bây giờ là bản nháp cho cái đời sống đó.</p>
-          <p class="takeaway">Tôi xây hệ thống không phải để bận rộn hơn, mà để một ngày được rảnh rang.</p>
-        </div>
-        <div class="story-item reveal">
-          <div class="q"><span class="num">07</span><h3>Sứ mệnh công việc của tôi là gì?</h3></div>
-          <p>Giúp những chuyên gia y tế giỏi nghề được nhiều người biết đến và có học viên, bệnh nhân đều đặn — bằng một con đường sạch, đúng chuẩn, không thổi phồng. Tôi muốn là người đầu tiên thật sự có ích trên hành trình internet marketing của họ.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CÂU CHUYỆN (dark) -->
-  <section id="cau-chuyen" class="feature-dark">
-    <div class="wrap">
-      <p class="eyebrow reveal">Câu chuyện của tôi</p>
-      <h2 class="reveal">Tôi từng mất tất cả chỉ sau một đêm</h2>
-      <p class="reveal">Có một buổi sáng tôi mở điện thoại lên và thấy kênh của mình đã bị Facebook khóa. Không phải khóa tạm. Là biến mất. Mấy năm gây dựng, bay sạch sau một đêm, chỉ vì tôi không hiểu luật chơi đủ sâu.</p>
-      <p class="reveal">Tôi đã muốn bỏ cuộc. Nhưng rồi tôi làm lại từ con số không — lần này làm sạch, làm bền, đúng tiêu chuẩn cộng đồng. Cái kênh đó về sau lên tới nút bạc. Và khi tôi chia sẻ cách làm cho bạn bè trong BNI, Eagle Camp, họ cũng ra kết quả, rồi xin tôi coaching. Tôi thành coach một cách tình cờ như vậy.</p>
-      <p class="pull reveal">Muốn đi xa trên internet, không thể đi bằng chiêu trò. Phải đi bằng sự tử tế và đúng luật.</p>
-      <a class="btn btn-ghost reveal" href="cau-chuyen.html">Đọc trọn câu chuyện →</a>
-    </div>
-  </section>
-
-  <!-- GIÁ TRỊ CỐT LÕI -->
-  <section id="gia-tri" class="alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Giá trị cốt lõi</p>
-        <h2>Bốn điều dẫn lối cho mọi quyết định của tôi</h2>
-      </div>
-      <div class="values reveal">
-        <div class="value">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
-          <h3>Tử tế &amp; sạch</h3>
-          <p>Làm đúng tiêu chuẩn, không thổi phồng, không chiêu trò. Tôi dị ứng nặng với marketing bẩn.</p>
-        </div>
-        <div class="value">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M20 10a8 8 0 0 0-15-3M4 14a8 8 0 0 0 15 3"/></svg></div>
-          <h3>Bền bỉ</h3>
-          <p>Không có cú bứt phá, chỉ có kỷ luật mỗi ngày. Thứ thể thao và Ironman dạy tôi, tôi mang thẳng vào nghề.</p>
-        </div>
-        <div class="value">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 11V7a5 5 0 0 1 10 0"/><rect x="5" y="11" width="14" height="10" rx="1"/></svg></div>
-          <h3>Tự do</h3>
-          <p>Tôi xây hệ thống để một ngày được sống tự do, đi khắp nơi — chứ không phải để mãi mắc kẹt trong công việc.</p>
-        </div>
-        <div class="value">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2zM12 21V7M12 7S10 3 7.5 3 5 7 5 7M12 7s2-4 4.5-4S19 7 19 7"/></svg></div>
-          <h3>Cho đi trước</h3>
-          <p>Chính những lần chia sẻ vô tư cho bạn bè đã mở ra cả sự nghiệp coaching của tôi. Tôi tin vào việc cho trước.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- KHOẢNH KHẮC -->
-  <section id="khoanh-khac">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Khoảnh khắc</p>
-        <h2>Con người tôi ngoài bàn làm việc</h2>
-        <p>Kỷ luật trên đường chạy, sự bền bỉ tôi mang vào cách xây kênh — và mục tiêu Ironman 2027.</p>
-      </div>
-      <div class="gallery reveal">
-        <figure class="g-wide"><img src="assets/vu-selfie-red.jpg" loading="lazy" alt="Nguyễn Thanh Vũ trên đường chạy" /><figcaption>Mỗi buổi tập là một viên gạch — không có ngày nào bứt phá, chỉ có đều đặn.</figcaption></figure>
-        <figure><img src="assets/vu-run-medal.jpg" loading="lazy" alt="Về đích cự ly 21km" /><figcaption>Về đích 21km — chặng tập cho mục tiêu Ironman 2027.</figcaption></figure>
-        <figure><img src="assets/vu-run-thumbsup.jpg" loading="lazy" alt="Sau buổi chạy" /><figcaption>Bền bỉ là thứ tôi tin, cả trên đường chạy lẫn trong nghề.</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- BÀI VIẾT -->
-  <section id="bai-viet" class="alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Blog</p>
-        <h2>Bài viết</h2>
-        <p>Những điều tôi học được về xây kênh, về nghề, và về con người tôi muốn trở thành.</p>
-      </div>
-      <div class="posts-grid reveal">
-        <a class="post-card feat" href="nguyen-thanh-vu-la-ai.html">
-          <span class="post-tag">Tự sự · Hồ sơ</span>
-          <h3>Nguyễn Thanh Vũ là ai?</h3>
-          <p>Tôi là ai, làm nghề gì, tin vào điều gì, và vì sao tôi cứ đâm đầu làm cho dân áo blouse. Kể luôn cái lần mất sạch kênh sau một đêm.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="bai-bat-dong-san-dong-tien.html">
-          <span class="post-tag">Đầu tư · Góc nhìn</span>
-          <h3>Mua bất động sản tạo dòng tiền: vì sao chọn đúng người cố vấn quan trọng hơn chọn đúng căn nhà</h3>
-          <p>Đa số người mua không thua vì sản phẩm tệ, họ thua vì tin nhầm người. Cách phân biệt “cò đất” với “cố vấn”, và 4 dấu hiệu nhận diện một người tư vấn tử tế.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="cau-chuyen.html">
-          <span class="post-tag">Tự sự · Câu chuyện</span>
-          <h3>Tôi từng mất tất cả vì một cú khóa kênh</h3>
-          <p>Từ một kênh bị xóa sổ sau một đêm đến nút bạc — và vì sao tôi chọn con đường làm sạch, làm bền.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="bai-2-loi-khoa-kenh.html">
-          <span class="post-tag">Hướng dẫn</span>
-          <h3>5 thứ khiến bác sĩ bị Facebook khóa kênh sau một đêm</h3>
-          <p>5 lỗi hầu hết bác sĩ không biết mình đang phạm, và cách dọn sạch một bài đăng trong 60 giây.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="bai-3-bo-nao-thu-2.html">
-          <span class="post-tag">Nội dung</span>
-          <h3>Vì sao nội dung AI viết ra đều nhạt như nhau</h3>
-          <p>Và cách "bộ não thứ hai" giúp bài của bác sĩ có dấu vân tay không ai bắt chước được.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="bai-4-ky-luat-ironman.html">
-          <span class="post-tag">Tư duy</span>
-          <h3>Tôi tập Ironman để hiểu một sự thật về xây kênh</h3>
-          <p>Không có cú bứt phá, chỉ có kỷ luật mỗi ngày — và đó là tin tốt cho bạn.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-        <a class="post-card" href="bai-5-duoc-biet-den.html">
-          <span class="post-tag">Tuyên ngôn</span>
-          <h3>Người giỏi VÀ được biết đến mới thắng</h3>
-          <p>Bất công lớn nhất ngành y đang trả giá: người giỏi thì im lặng, kẻ ồn ào thì chiếm sân.</p>
-          <span class="read-more">Đọc tiếp →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- LIÊN HỆ -->
-  <section id="lien-he">
-    <div class="wrap">
-      <div class="contact-card reveal">
-        <div class="c-copy">
-          <p class="eyebrow">Liên hệ</p>
-          <h2>Đang muốn xây một cái kênh sạch và bền?</h2>
-          <p>Nhắn cho tôi một dòng về cái kênh bạn đang xây dở. Tôi đọc hết, và sẽ chỉ cho bạn bước nhỏ tiếp theo nên làm.</p>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:hanjonguyen132@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hanjonguyen132@gmail.com</a>
-          <a href="#bai-viet"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg>Nhắn tin trao đổi cùng tôi</a>
-          <a href="nguyen-thanh-vu-la-ai.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Nguyễn Thanh Vũ là ai?</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <div class="fb">Nguyễn Thanh Vũ</div>
-      <div>Làm sạch · Làm bền · Đúng tiêu chuẩn cộng đồng</div>
-      <div>© 2026 · Coach xây kênh online</div>
-    </div>
-  </footer>
+<section class="values" id="gia-tri"><h2>Giá trị</h2><ul><li class="rise"><span>01</span><h3>Tử tế & sạch</h3><p>Làm đúng tiêu chuẩn, không thổi phồng, không chiêu trò. Tôi dị ứng nặng với marketing bẩn.</p></li><li class="rise"><span>02</span><h3>Bền bỉ</h3><p>Không có cú bứt phá, chỉ có kỷ luật mỗi ngày. Thứ thể thao và Ironman dạy tôi, tôi mang thẳng vào nghề.</p></li><li class="rise"><span>03</span><h3>Tự do</h3><p>Tôi xây hệ thống để một ngày được sống tự do, đi khắp nơi — chứ không phải để mãi mắc kẹt trong công việc.</p></li><li class="rise"><span>04</span><h3>Cho đi trước</h3><p>Chính những lần chia sẻ vô tư cho bạn bè đã mở ra cả sự nghiệp coaching của tôi. Tôi tin vào việc cho trước.</p></li></ul></section>
+<section id="bai-viet"><h2>Bài viết</h2><div class="stack">
+<article class="card" style="--i:0">
+ <header><span class="no">01</span><div><small>Tự sự · Hồ sơ</small><h3>Nguyễn Thanh Vũ là ai?</h3></div>
+ <a class="go" href="nguyen-thanh-vu-la-ai.html" aria-label="Đọc bài: Nguyễn Thanh Vũ là ai?">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Tôi là ai, làm nghề gì, tin vào điều gì, và vì sao tôi cứ đâm đầu làm cho dân áo blouse. Kể luôn cái lần mất sạch kênh sau một đêm.</p><a href="nguyen-thanh-vu-la-ai.html">Đọc bài này →</a></div><div class="art"><img src="assets/vu-portrait-suit.jpg" alt="" loading="lazy"></div></div>
+</article>
+<article class="card" style="--i:1">
+ <header><span class="no">02</span><div><small>Đầu tư · Góc nhìn</small><h3>Mua bất động sản tạo dòng tiền: vì sao chọn đúng người cố vấn quan trọng hơn chọn đúng căn nhà</h3></div>
+ <a class="go" href="bai-bat-dong-san-dong-tien.html" aria-label="Đọc bài: Mua bất động sản tạo dòng tiền: vì sao chọn đúng người cố vấn quan trọng hơn chọn đúng căn nhà">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Đa số người mua không thua vì sản phẩm tệ, họ thua vì tin nhầm người. Cách phân biệt “cò đất” với “cố vấn”, và 4 dấu hiệu nhận diện một người tư vấn tử tế.</p><a href="bai-bat-dong-san-dong-tien.html">Đọc bài này →</a></div><div class="art"><img src="assets/vu-suit-sitting.jpg" alt="" loading="lazy"></div></div>
+</article>
+<article class="card" style="--i:2">
+ <header><span class="no">03</span><div><small>Tự sự · Câu chuyện</small><h3>Tôi từng mất tất cả vì một cú khóa kênh</h3></div>
+ <a class="go" href="cau-chuyen.html" aria-label="Đọc bài: Tôi từng mất tất cả vì một cú khóa kênh">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Từ một kênh bị xóa sổ sau một đêm đến nút bạc — và vì sao tôi chọn con đường làm sạch, làm bền.</p><a href="cau-chuyen.html">Đọc bài này →</a></div><div class="art"><img src="assets/vu-selfie-red.jpg" alt="" loading="lazy"></div></div>
+</article>
+<article class="card" style="--i:3">
+ <header><span class="no">04</span><div><small>Hướng dẫn</small><h3>5 thứ khiến bác sĩ bị Facebook khóa kênh sau một đêm</h3></div>
+ <a class="go" href="bai-2-loi-khoa-kenh.html" aria-label="Đọc bài: 5 thứ khiến bác sĩ bị Facebook khóa kênh sau một đêm">↗</a></header>
+ <div class="cbody"><div class="desc"><p>5 lỗi hầu hết bác sĩ không biết mình đang phạm, và cách dọn sạch một bài đăng trong 60 giây.</p><a href="bai-2-loi-khoa-kenh.html">Đọc bài này →</a></div><div class="art type"><b>5 LỖI</b></div></div>
+</article>
+<article class="card" style="--i:4">
+ <header><span class="no">05</span><div><small>Nội dung</small><h3>Vì sao nội dung AI viết ra đều nhạt như nhau</h3></div>
+ <a class="go" href="bai-3-bo-nao-thu-2.html" aria-label="Đọc bài: Vì sao nội dung AI viết ra đều nhạt như nhau">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Và cách “bộ não thứ hai” giúp bài của bác sĩ có dấu vân tay không ai bắt chước được.</p><a href="bai-3-bo-nao-thu-2.html">Đọc bài này →</a></div><div class="art type"><b>BỘ NÃO<br>THỨ HAI</b></div></div>
+</article>
+<article class="card" style="--i:5">
+ <header><span class="no">06</span><div><small>Tư duy</small><h3>Tôi tập Ironman để hiểu một sự thật về xây kênh</h3></div>
+ <a class="go" href="bai-4-ky-luat-ironman.html" aria-label="Đọc bài: Tôi tập Ironman để hiểu một sự thật về xây kênh">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Không có cú bứt phá, chỉ có kỷ luật mỗi ngày — và đó là tin tốt cho bạn.</p><a href="bai-4-ky-luat-ironman.html">Đọc bài này →</a></div><div class="art"><img src="assets/vu-run-medal.jpg" alt="" loading="lazy"></div></div>
+</article>
+<article class="card" style="--i:6">
+ <header><span class="no">07</span><div><small>Tuyên ngôn</small><h3>Người giỏi VÀ được biết đến mới thắng</h3></div>
+ <a class="go" href="bai-5-duoc-biet-den.html" aria-label="Đọc bài: Người giỏi VÀ được biết đến mới thắng">↗</a></header>
+ <div class="cbody"><div class="desc"><p>Bất công lớn nhất ngành y đang trả giá: người giỏi thì im lặng, kẻ ồn ào thì chiếm sân.</p><a href="bai-5-duoc-biet-den.html">Đọc bài này →</a></div><div class="art"><img src="assets/vu-run-thumbsup.jpg" alt="" loading="lazy"></div></div>
+</article></div></section>
+<section id="khoanh-khac"><h2>Khoảnh khắc</h2><div class="shots"><figure class="rise"><img src="assets/vu-selfie-red.jpg" alt="" loading="lazy"><figcaption>Mỗi buổi tập là một viên gạch — không có ngày nào bứt phá, chỉ có đều đặn.</figcaption></figure><figure class="rise"><img src="assets/vu-run-medal.jpg" alt="" loading="lazy"><figcaption>Tập thể thao mỗi ngày.</figcaption></figure><figure class="rise"><img src="assets/vu-run-thumbsup.jpg" alt="" loading="lazy"><figcaption>Bền bỉ là thứ tôi tin, cả trên đường chạy lẫn trong nghề.</figcaption></figure></div></section>
+<section class="contact" id="lien-he"><h2>Liên hệ</h2>
+ <p>Đang muốn xây một cái kênh sạch và bền? Nhắn cho tôi một dòng về cái kênh bạn đang xây dở. Tôi đọc hết, và sẽ chỉ cho bạn bước nhỏ tiếp theo nên làm.</p>
+ <a class="btn" href="mailto:hanjonguyen132@gmail.com">Nhắn tin trao đổi cùng tôi</a></section>
+<footer>Nguyễn Thanh Vũ · Làm sạch · Làm bền · Đúng tiêu chuẩn cộng đồng · © 2026</footer>
 
 <script>
-  document.body.classList.remove('no-js');
-  var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
-  if(t&&l){t.addEventListener('click',function(){l.classList.toggle('open');});
-    l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open');});});}
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var items=document.querySelectorAll('.reveal');
-  if(reduce||!('IntersectionObserver' in window)){items.forEach(function(e){e.classList.add('in');});}
-  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -6% 0px'});items.forEach(function(e){io.observe(e);});}
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const head = document.getElementById('head');
+const pics = {}; head.querySelectorAll('img').forEach(e => pics[e.dataset.k] = e);
+let shown = 'c', lock = 0, last = 0;
+function show(k) { if (k !== shown) { pics[shown].classList.remove('on'); pics[k].classList.add('on'); shown = k; } }
+function pose(x, y) {        // x,y: -1..1 tính từ giữa khuôn mặt -> chọn hướng nhìn
+  const h = x < -.24 ? 'l' : x > .24 ? 'r' : '', v = y < -.3 ? 'u' : y > .36 ? 'd' : '';
+  return v + h || 'c';
+}
+function look(x, y) {
+  if (Date.now() < lock) return;
+  show(pose(x, y));
+  if (!still) head.style.transform = `translate(${x*10}px, ${y*8}px) perspective(900px) rotateY(${x*6}deg) rotateX(${-y*5}deg)`;
+}
+function mood(k, ms) { lock = Date.now() + ms; last = lock; head.style.transform = ''; show(k); }
+const clamp = v => Math.max(-1, Math.min(1, v));
+function move(e) {
+  const r = head.getBoundingClientRect();
+  last = Math.max(last, Date.now());
+  look(clamp((e.clientX - r.left - r.width/2) / (innerWidth*.35)), clamp((e.clientY - r.top - r.height*.36) / (innerHeight*.4)));
+}
+addEventListener('pointermove', move); addEventListener('pointerdown', move);
+const moods = ['nhay','cuoi','nhan','nghi']; let m = 0;
+head.addEventListener('click', () => mood(moods[m++ % moods.length], 1600));
+Object.entries({'#ve-toi':'nhay', '#gia-tri':'nghi', '#bai-viet':'cuoi', '#lien-he':'cuoi'}).forEach(([h, k]) =>
+  document.querySelectorAll(`nav a[href="${h}"]`).forEach(a => a.addEventListener('pointerenter', () => mood(k, 1300))));
+if (!still) setInterval(() => { if (Date.now() - last > 3500) show(['c','c','nhay','c','cuoi','c','nhan'][Math.floor(Math.random()*7)]); }, 2200);
+
+const lead = document.getElementById('lead');
+lead.innerHTML = lead.textContent.trim().split(/\s+/).map(w => `<i>${w}</i>`).join(' ');
+const words = [...lead.children], cards = [...document.querySelectorAll('.card')];
+function scroll() {
+  const r = lead.getBoundingClientRect();
+  const p = (innerHeight*.9 - r.top) / (r.height + innerHeight*.3);
+  words.forEach((w, i) => w.classList.toggle('lit', i < p*words.length));
+  if (innerWidth > 760 && !still) cards.forEach((c, i) => {
+    const n = cards[i+1]; if (!n) return;
+    const q = clamp(1 - (n.getBoundingClientRect().top - c.getBoundingClientRect().top) / (c.offsetHeight + 80));
+    c.style.scale = 1 - Math.max(0, q)*.05;
+  });
+}
+addEventListener('scroll', scroll, {passive:true}); scroll();
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), {threshold:.15});
+document.querySelectorAll('.rise').forEach(e => io.observe(e));
 </script>
 </body>
 </html>
